@@ -19,8 +19,8 @@ For files 1–5, use the **Hospital** version of each dataset, not the national 
 
 | File | Used for | Measure / column |
 |---|---|---|
-| HCAHPS | **Target:** overall hospital rating, linear mean score (0–100) | `H_HSP_RATING_LINEAR_SCORE` → `HCAHPS Linear Mean Value` |
-| General Information | Hospital type, ownership, region (derived from state); defines the list of hospitals | `Hospital Type`, `Hospital Ownership`, `State` |
+| HCAHPS | **Target:** overall hospital rating, linear mean score (0–100); defines the study hospitals (those with a numeric score) | `H_HSP_RATING_LINEAR_SCORE` → `HCAHPS Linear Mean Value` |
+| General Information | Hospital type, ownership, region (derived from state) | `Hospital Type`, `Hospital Ownership`, `State` |
 | Provider of Services | Beds, urban/rural, medical-school affiliation | `BED_CNT`, `CBSA_URBN_RRL_IND`, `MDCL_SCHL_AFLTN_CD` (1 major, 2 limited, 3 graduate, 4 none, per the CMS POS record layout). `PRVDR_NUM` is the hospital ID (= `Facility ID`). |
 | Complications and Deaths | Hospital-wide mortality, patient-safety composite | `Hybrid_HWM`, `PSI_90` |
 | Timely and Effective Care | Sepsis care compliance, concurrent opioid prescribing, ED time | `SEP_1`, `SAFE_USE_OF_OPIOIDS`, `OP_18b` |
